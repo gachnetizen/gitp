@@ -722,8 +722,8 @@ h3 {
 }
 
 .social a:hover {
-    background: var(--sky);
-    border-color: var(--sky);
+    background: var(--gold);
+    border-color: var(--gold);
     color: var(--navy);
 }
 
